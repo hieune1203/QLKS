@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+
+<body onload="checkLogin(); hienThiDP();">
+
+<h1>Đặt phòng</h1>
+
+<div class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="phong.html">Phòng</a>
+    <a href="khachhang.html">Khách hàng</a>
+    <a href="hoadon.html">Hóa đơn</a>
+    <a href="#" onclick="logout()">Đăng xuất</a>
+</div>
+
+<div class="container">
+    <input id="madat" placeholder="Mã đặt">
+    <input id="makh_dp" placeholder="Mã KH">
+    <input id="maphong_dp" placeholder="Mã phòng">
+    <input type="date" id="ngaynhan">
+    <input type="date" id="ngaytra">
+
+    <button onclick="datPhong()">Đặt</button>
+
+    <table>
+        <tr>
+            <th>Mã</th><th>KH</th><th>Phòng</th><th>Nhận</th><th>Trả</th><th>Xóa</th>
+        </tr>
+        <tbody id="dsDP"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

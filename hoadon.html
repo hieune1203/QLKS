@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+
+<body onload="checkLogin(); hienThiHD();">
+
+<h1>Hóa đơn</h1>
+
+<div class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="phong.html">Phòng</a>
+    <a href="khachhang.html">Khách hàng</a>
+    <a href="datphong.html">Đặt phòng</a>
+    <a href="#" onclick="logout()">Đăng xuất</a>
+</div>
+
+<div class="container">
+    <input id="mahd" placeholder="Mã HD">
+    <input id="madat_hd" placeholder="Mã đặt">
+
+    <select id="pttt" onchange="chonThanhToan()">
+        <option value="tienmat">Tiền mặt</option>
+        <option value="qr">QR Code</option>
+    </select>
+
+    <button onclick="taoHD()">Tạo hóa đơn</button>
+
+    <div id="qrBox" style="display:none;">
+        <h3>Quét QR để thanh toán</h3>
+        <img id="qrImg" width="200">
+    </div>
+
+    <table>
+        <tr>
+            <th>Mã</th><th>Mã đặt</th><th>Tổng</th><th>Thanh toán</th>
+        </tr>
+        <tbody id="dsHD"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

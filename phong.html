@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quản lý phòng</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body onload="checkLogin(); hienThiPhong();">
+
+<h1>Quản lý phòng</h1>
+
+<div class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="#" onclick="logout()">Đăng xuất</a>
+</div>
+
+<div class="container">
+    <input id="maphong" placeholder="Mã phòng">
+    <input id="loaiphong" placeholder="Loại phòng">
+    <input id="giaphong" type="number" placeholder="Giá phòng">
+    <input id="trangthai" placeholder="Trạng thái">
+
+    <button onclick="themPhong()">Thêm</button>
+
+    <table>
+        <tr>
+            <th>Mã</th>
+            <th>Loại</th>
+            <th>Giá</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+        <tbody id="dsPhong"></tbody>
+    </table>
+</div>
+
+</body>
+</html>

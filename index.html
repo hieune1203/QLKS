@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trang chủ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body onload="checkLogin(); taoDuLieuDemo(); hienThiPhong();">
+
+<h1>HỆ THỐNG KHÁCH SẠN</h1>
+
+<div class="menu">
+    <a href="phong.html">Phòng</a>
+    <a href="khachhang.html">Khách hàng</a>
+    <a href="datphong.html">Đặt phòng</a>
+    <a href="hoadon.html">Hóa đơn</a>
+    <a href="#" onclick="logout()">Đăng xuất</a>
+</div>
+
+<div class="container">
+    <h2>Danh sách phòng</h2>
+    <button onclick="resetDemo()">Reset</button>
+
+    <table>
+        <tr>
+            <th>Mã</th><th>Loại</th><th>Giá</th><th>Trạng thái</th><th>Ảnh</th>
+        </tr>
+        <tbody id="dsPhong"></tbody>
+    </table>
+</div>
+
+</body>
+</html>
